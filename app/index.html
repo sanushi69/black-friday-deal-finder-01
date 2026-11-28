@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission Control — Black Friday 2026</title>
+<meta name="description" content="A Black Friday mission planner: pick a budget, get a buy-plan of checked deals in buy order, with honest verdicts and buy-now timing calls.">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">BLACK FRIDAY 2026 · 28 CHECKED DEALS · 4 STORES</p>
+  <h1>Mission Control</h1>
+  <p class="tagline">Don't browse a wall of deals. Pick a budget — we build your buy-plan: what to grab first, what is solid, and what to skip.</p>
+  <nav class="tabs" aria-label="Views">
+    <button id="tab-plan" class="tab active" aria-pressed="true">🎯 Mission plan</button>
+    <button id="tab-browse" class="tab" aria-pressed="false">🔍 Browse all deals</button>
+  </nav>
+</header>
+
+<main>
+  <section class="budget" id="budget-row" aria-label="Choose your mission budget">
+    <span class="budget-label">Your mission budget:</span>
+  </section>
+
+  <section id="dashboard" class="dashboard" aria-live="polite"></section>
+  <p id="count" class="count" aria-live="polite"></p>
+
+  <section id="filters" class="filters" hidden>
+    <label>Search <input id="search" type="search" placeholder="Try “AirPods”, “TV”, “vacuum”…"></label>
+    <label>Store <select id="store"></select></label>
+    <label>Category <select id="category"></select></label>
+    <label>Min. discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% or more</option>
+        <option value="40">40% or more</option>
+        <option value="50">50% or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="plan">Mission order</option>
+        <option value="discount">Biggest discount</option>
+        <option value="saving">Biggest saving ($)</option>
+        <option value="price-low">Price: low to high</option>
+        <option value="price-high">Price: high to low</option>
+      </select>
+    </label>
+  </section>
+
+  <div id="results"></div>
+</main>
+
+<footer>
+  <h2>How this was checked</h2>
+  <p>Every price above was read from a deals source that names the store — NBC Select's tracker, Benzinga via TradingView, 9to5Toys, Product Bible and Good Housekeeping — on Black Friday, 27 Nov 2026, and re-checked on 28 Nov 2026, 21:10 WIB. Each card names its source. Prices move during the sale: confirm the price on the store page before you pay.</p>
+  <p>Verdicts are honest: <strong>TRUE DEAL</strong> means 40%+ off at or near its lowest price ever; <strong>STRONG</strong> means a real 20–39% cut; <strong>FAIR</strong> means a small cut — only buy it if you already wanted it. <strong>BUY NOW</strong> means that store's sale ends 28–29 Nov; <strong>WAIT OK</strong> means Amazon's sale runs to Cyber Monday, 30 Nov.</p>
+  <p class="fine">Mission Control is an independent deal finder, not affiliated with Amazon, Best Buy, Walmart or Target. Store links open that store's listing for the product.</p>
+</footer>
+</body>
+</html>
