@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealSleuth — Black Friday Deal Finder</title>
+<meta name="description" content="28 real Black Friday and Cyber Monday deals, each price-checked on 28 Nov 2026 at its store, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">Black Friday · Cyber Monday 2026</p>
+  <h1>DealSleuth</h1>
+  <p class="tagline">Real deals, checked by hand — not inflated “was” prices. Every price below was
+  read at its store (or a deals source naming the store) on <strong>28 Nov 2026</strong>, and
+  every deal carries an honest verdict: a true deal, a strong deal, a fair price, or a routine sale.</p>
+  <div id="stats" class="stats" aria-label="Deal summary"></div>
+</header>
+
+<main>
+  <section id="list-view">
+    <div class="controls">
+      <label class="search-label">Search deals
+        <input id="search" type="search" placeholder="Try “AirPods”, “OLED”, “Dyson”… " autocomplete="off">
+      </label>
+      <label>Sort by
+        <select id="sort"></select>
+      </label>
+      <label><span id="discount-label">Any discount</span>
+        <input id="min-discount" type="range" min="0" max="70" step="10" value="0">
+      </label>
+      <div class="quick">
+        <button id="verdict-all" type="button" class="chip">All verdicts</button>
+        <button id="verdict-true" type="button" class="chip">True deals only</button>
+      </div>
+    </div>
+
+    <h2>Categories</h2>
+    <div id="cats" class="chips"></div>
+    <h2>Stores</h2>
+    <div id="stores" class="chips"></div>
+
+    <div class="count-row"><h2>All deals</h2><span id="count" aria-live="polite"></span></div>
+    <div id="grid" class="grid"></div>
+
+    <section id="compare" class="compare" aria-label="Same product at four stores"></section>
+
+    <section class="how">
+      <h2>How we decide “is it really a deal?”</h2>
+      <ul>
+        <li><strong class="verdict verdict-true">True deal</strong> — 40% or more off, and the sale price beats the price the product has actually sold at.</li>
+        <li><strong class="verdict verdict-strong">Strong deal</strong> — 20–39% off a real usual price.</li>
+        <li><strong class="verdict verdict-fair">Fair price</strong> — 10–19% off. Fine if you need it now.</li>
+        <li><strong class="verdict verdict-routine">Routine sale</strong> — under 10% off. A small cut dressed as a doorbuster; waiting costs little.</li>
+      </ul>
+      <p>Three deals were verified directly on the store’s own product page (Sony WH-1000XM5, Hisense 98″ QD5,
+      LG C6 OLED at Best Buy); the rest were verified in a deals source that names the store, and the source is
+      shown on every card. Prices move fast in deal season — the store’s page is the final word before you buy.</p>
+    </section>
+  </section>
+
+  <section id="detail-view" hidden></section>
+</main>
+
+<footer>
+  <p>DealSleuth — an independent Black Friday deal finder. Not affiliated with Amazon, Best Buy,
+  Walmart, Target, or any brand shown. Prices checked 28 Nov 2026, 09:40–09:50 WIB; they can change.
+  Store links open the store’s product page or its search for that exact product.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>

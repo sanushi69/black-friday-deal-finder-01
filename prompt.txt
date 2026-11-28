@@ -1,0 +1,1 @@
+Build entry 1 for the make.fun bounty "Black Friday Deal Finder" (slug: black-friday-deal-finder-01). Build a static site of REAL Black Friday / Cyber Monday deals you found and checked yourself — each deal with store link, sale price, usual price, and check time.
